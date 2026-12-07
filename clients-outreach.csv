@@ -1,0 +1,2 @@
+date,project_name,client_name,client_type,city,website,preview_url,repo_url,client_email,language,admin_added,status,notes
+2026-12-07,nemo-pool-service,Nemo Pool Service,Residential Swimming Pool Cleaning & Maintenance,"Port St. Lucie, FL",https://nemopoolservice.com/,https://nemo-pool-service.pages.dev/,https://github.com/medanis7/nemo-pool-service-site,none-published,English,no,deployed,"Family-owned; no public email found; Gmail draft skipped; outreach copy saved in OUTREACH_MESSAGE.md; deployed to Cloudflare Pages"

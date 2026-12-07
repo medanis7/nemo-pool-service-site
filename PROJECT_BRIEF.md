@@ -5,7 +5,7 @@ CLIENT_TYPE: Residential Swimming Pool Cleaning & Maintenance
 CLIENT_CITY: Port St. Lucie, FL
 CLIENT_URL: https://nemopoolservice.com/
 SOCIAL_URLS: Google Maps ("Nemo Pool Service 977 SW Aviation Ave Port St. Lucie FL") and any links found on https://nemopoolservice.com/
-CLIENT_EMAIL: TBD (extract from nemopoolservice.com source/metadata or Facebook if present; otherwise prepare outreach copy for their website contact form / social message)
+CLIENT_EMAIL: None published on nemopoolservice.com (no mailto/email in HTML, metadata or footer). Outreach copy saved in OUTREACH_MESSAGE.md for their website contact form.
 LANGUAGE: English
 
 BUSINESS_DETAILS:
