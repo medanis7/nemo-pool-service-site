@@ -1,10 +1,11 @@
-# CLIENT_RESEARCH.md — Nemo Pool Service
+# CLIENT_RESEARCH.md — Nemo Pool Services
 
 **Project:** nemo-pool-service
-**Client:** Nemo Pool Service
-**Type:** Residential swimming pool cleaning & maintenance
-**City:** Port St. Lucie, FL
-**Website:** https://nemopoolservice.com/
+**Client:** Nemo Pool Services
+**Type:** Residential & commercial pool cleaning, chemical balancing & maintenance
+**City:** Bradenton & Fort Myers, FL (Manatee, Sarasota, Lee & Collier Counties)
+**Website:** https://nemopoolservices.com/
+**Legacy site:** https://nemopoolservice.com/ (Port St. Lucie, FL)
 **Language:** English
 **Research date:** December 7, 2026
 
@@ -14,35 +15,41 @@
 
 | Field | Found value |
 |---|---|
-| Business name | Nemo Pool Service |
-| Tagline / position | Family owned and operated; "Golden Rule" based company; Customer Satisfaction Guaranteed |
-| Phone | (772) 579-1188 — `tel:+17725791188` / `https://wa.me/17725791188` |
-| Address | 977 SW Aviation Ave, Port St. Lucie, FL 34953, United States |
-| Email | **None published** — no `mailto:` or email address in page HTML, metadata, links or footer. Contact is via phone and the GoDaddy contact form. |
-| Social profiles | No social links on the website. A Google Business Profile listing exists ("Nemo Pool Service, 977 SW Aviation Ave"). No Facebook link published. |
-| Site platform | GoDaddy Website Builder 8.0 (GoCentral), copyright 2018 |
-| Hours (website) | Mon–Fri 9:00 AM–6:00 PM · Sat by appointment · Sun closed |
-| Hours (Google listing) | Daily 8:00 AM–6:00 PM |
-| Service area | Port St. Lucie and surrounding St. Lucie County |
+| Business name | Nemo Pool Services |
+| Tagline / position | Expert pool care; family-owned, 7+ years of experience, Licensed & Insured, competitive pricing, constant customer communication |
+| Phone — Manatee & Sarasota | (941) 324-1491 — `tel:+19413241491` / `https://wa.me/19413241491` |
+| Phone — Lee & Collier | (239) 910-1818 — `tel:+12399101818` / `https://wa.me/12399101818` |
+| Address — Bradenton | 5632 25th Street Circle East, Bradenton, FL 34203 |
+| Address — Fort Myers | 18291 Useppa Rd, Fort Myers, FL 33967 |
+| Email — Manatee & Sarasota | `sales@nemopoolservices.com` |
+| Email — Lee & Collier | `swfl@nemopoolservices.com` |
+| Social profiles | No social links published on the site. "Message us on WhatsApp" links point to both branch numbers. |
+| Site platform | GoDaddy Website Builder 8.0 (Starfield Technologies); copyright 2025 |
+| Hours | Open daily 6:00 AM – 9:00 PM |
+| Service area | Bradenton, Sarasota, Palmetto, Fort Myers, San Carlos Park, Bonita Springs, Cape Coral, Estero, Lehigh Acres, Naples, FL |
+| Trust markers | "Licensed and Insured", "7+ years of experience", Customer Satisfaction Guaranteed |
 
-**Email handling:** Because no direct address was discoverable, the Gmail webhook step is intentionally skipped and the outreach copy is saved in `OUTREACH_MESSAGE.md` for the website contact form.
+**Email handling:** Two real addresses were discovered in the site footer, so the Gmail draft is addressed to `sales@nemopoolservices.com` (primary branch).
+
+**Legacy domain:** `nemopoolservice.com` is the older Port St. Lucie / Treasure Coast site (977 SW Aviation Ave, (772) 579-1188) — still live. The prototype unifies both SWFL branches under the current brand `nemopoolservices.com`.
 
 ---
 
 ## 2. Brand Colors & Typography
 
-Colors sampled from the real logo (`nemo-logo.jpg`):
+Colors sampled from the real fish logo and current site:
 
 | Role | Hex | Notes |
 |---|---|---|
-| Primary teal | `#0B8FA8` | Logo banner, primary brand color |
-| Deep teal / ink | `#08343E` / `#04333E` | Dark sections, headings |
-| Clownfish orange | `#F4791F` | Logo mark accent; used for primary CTAs |
+| Clownfish orange | `#F4791F` / `#F26522` | Logo body; used for primary CTAs |
+| Deep ink / charcoal | `#08343E` / `#0B2B33` | Logo outline, dark sections, headings |
+| Primary teal | `#0B8FA8` | Site accents, links |
+| Deep teal | `#04333E` | Dark panels, header/footer |
 | Aqua tint | `#E7F4F7` | Soft icon backgrounds and highlights |
 | Sand / off-white | `#F3F9FA` | Alternate section background |
 | Text soft | `#395B64` | Body copy |
 
-**Typography:** Original site used *Special Elite* (typewriter) + *Open Sans* — a dated, low-legibility combination. The prototype upgrades to **Plus Jakarta Sans** (400–800) for a clean, trustworthy, modern feel while keeping the friendly personality of the brand.
+**Typography:** The live site uses *Fjalla One* (headings) + *Source Sans Pro* (body). The prototype keeps **Plus Jakarta Sans** (400–800) for a clean, trustworthy, modern feel while retaining the friendly, family-owned personality of the brand.
 
 ---
 
@@ -50,12 +57,14 @@ Colors sampled from the real logo (`nemo-logo.jpg`):
 
 Authentic wording reused (lightly edited for clarity) from the live site:
 
-- "Dependable Pool Cleaning Experts" — about heading.
-- "We are a family owned and operated business who takes pride in offering exceptional service in every way. Our ethical and dependable approach brings you the most value for all your pool service needs."
-- "…keep your pool crystal clear and chemically balanced for your family to enjoy year round."
-- "We will go above and beyond to earn your ongoing business and complete satisfaction. Any concerns will be addressed with prompt and thorough attention to make it right. We are a 'Golden Rule' based company…"
-- "Each pool we service is a reflection on us and referrals are appreciated."
-- Full service checklist (chemical analysis; pH/alkalinity/calcium hardness/stabilizer/salt/chlorine; filter, pump basket, skimmer basket; net; brush; waterline tiles; vacuum; check equipment; acid wash salt cells; lubricate O-rings; adjust pump timers; algaecides).
+- "Expert Pool Care Services" — document title / hero.
+- "At Nemo Pool Services, we have more than 7 years of experience in the pool cleaning industry. Our team of experts has the knowledge and skills to handle any pool cleaning job, no matter how big or small."
+- "We also offer flexible scheduling to fit your needs."
+- "We believe that high-quality pool cleaning services should be affordable for everyone. That's why we offer competitive pricing and will work with you to find a plan that fits your budget."
+- "We stay in constant communication with our customers until the job is done."
+- "Making a Splash: Our Stunning Pool Cleaning Results" — video section.
+- Contact block: both branch addresses, both phones ("(941) 324 1491 – Manatee and Sarasota County", "(239) 910 1818 – Lee and Collier County"), both emails, "Hours: Open today 06:00 am – 09:00 pm", "Licensed and Insured".
+- Full service list: chemical balancing; pH/alkalinity/calcium hardness/stabilizer/salt/chlorine; filter, pump basket, skimmer basket; net; brush; waterline tiles; vacuum; equipment check; acid wash salt cells; lubricate O-rings; adjust pump timers; algaecides.
 
 All copy is stored in `public/data/content.json`.
 
@@ -67,27 +76,28 @@ Every image used by the prototype is listed below and tagged.
 
 | File | Tag | What it is | Source URL |
 |---|---|---|---|
-| `public/images/client/nemo-logo.jpg` | **[REAL]** | Authentic Nemo Pool Service logo (clownfish + teal banner + phone) | `https://img1.wsimg.com/isteam/ip/40fd9453-5865-4131-b8db-714948077ec3/logo/6bb3a05b-d2b9-4b59-85f3-bb5cd89bc7c2.jpg/:/rs=h:300/qt=q:95` |
-| `public/images/client/nemo-logo-mark.jpg` | **[REAL]** | Crop of the authentic logo mark (clownfish) for the site header | Derived from the logo above |
-| `public/images/stock/pool-hero.jpg` | **[GENERIC_STOCK]** | Sparkling resort pool with palms — hero image | `https://img1.wsimg.com/isteam/stock/100657` (GoDaddy stock photo used on the client's own site) |
-| `public/images/stock/pool-1.jpg` | **[GENERIC_STOCK]** | Technician vacuuming a tiled pool | `https://img1.wsimg.com/isteam/stock/18145` (GoDaddy stock photo used on the client's site) |
-| `public/images/stock/pool-2.jpg` | **[GENERIC_STOCK]** | Pool vacuum head on blue mosaic tile | `https://img1.wsimg.com/isteam/stock/8qJAoae` (GoDaddy stock photo used on the client's site) |
-| `public/images/stock/pool-3.jpg` | **[GENERIC_STOCK]** | Hand testing pool water chemistry | `https://img1.wsimg.com/isteam/stock/Q3Kdgrb` (GoDaddy stock photo used on the client's site) |
+| `public/images/client/nemo-logo-mark.png` | **[REAL]** | Authentic Nemo Pool Services clownfish logo, cropped to remove the clipped banner text and served transparent | `https://img1.wsimg.com/isteam/ip/884ff2b2-3d1f-431c-a122-04c17547132b/image.png` |
+| `public/images/stock/hero-2025.jpg` | **[GENERIC_STOCK]** | Technician vacuuming a clear pool — hero image | `https://img1.wsimg.com/isteam/stock/71150` (GoDaddy stock photo used on the client's current site) |
+| `public/images/stock/service-2025.jpg` | **[GENERIC_STOCK]** | Sparkling resort-style pool with clean decking — about section | `https://img1.wsimg.com/isteam/stock/113347` (GoDaddy stock photo used on the client's site) |
+| `public/images/stock/pool-2025-a.jpg` | **[GENERIC_STOCK]** | Pool vacuum hose and brush beside clear water — gallery | `https://img1.wsimg.com/isteam/stock/4977` (GoDaddy stock photo used on the client's site) |
+| `public/images/stock/pool-2025-b.jpg` | **[GENERIC_STOCK]** | Swimmer relaxing in an infinity pool — gallery | `https://img1.wsimg.com/isteam/stock/zpW79b0` (GoDaddy stock photo used on the client's site) |
 
 **Notes on authenticity:**
-- The site does not contain the `image26` / `image27` / `image28` assets referenced in the brief, nor any genuine crew, facility or project photography. Its only real brand asset is the logo.
-- All photographic assets on the live site are GoDaddy stock library images; they are therefore tagged `[GENERIC_STOCK]` rather than `[REAL]`, even though they are served from the client's domain.
-- No stock imagery from third parties was added; the prototype reuses the pool photography already published on the client's site, with an on-page caption disclosing that photos illustrate the standard of care.
-- The real logo is never replaced by a stock mark; both header and footer use the authentic logo files.
+- The only genuine brand asset on the current site is the clownfish logo (`image.png`) plus the favicon. The prototype uses the real fish mark in the header, favicon, footer and JSON-LD logo.
+- All photography on the live site is GoDaddy stock imagery, so it is tagged `[GENERIC_STOCK]` even though it is served from the client's domain.
+- Legacy Port St. Lucie logo/photos (`nemo-logo.jpg`, `pool-hero.jpg`, `pool-1/2/3.jpg`) were removed from the prototype to avoid mixing the old Treasure Coast brand with the current SWFL identity.
+- The real logo is never replaced by a stock mark.
+- On-page gallery caption discloses that photos illustrate the standard of care.
 
 ---
 
 ## 5. Design & Conversion Improvements
 
-1. **2018 → 2026:** replaced the typewriter font and text wall with a modern type system, generous spacing and scannable cards.
-2. **Mobile-first:** sticky tap-to-call/WhatsApp bar, stacked layout, large touch targets.
-3. **Trust first:** family-owned, Golden Rule and Satisfaction Guarantee surfaced in the hero, trust strip and about section.
-4. **11-point checklist** reorganized into 4 visual categories (Chemistry, Cleaning, Filtration, Salt & Algae).
-5. **Frictionless request flow:** service picker + name/phone/neighborhood/notes → one-tap pre-filled WhatsApp message, with call fallback.
-6. **Local SEO:** LocalBusiness JSON-LD with address, phone, hours and area served; descriptive meta/OG tags; `robots.txt` + `sitemap.xml`.
-7. **No admin panel** created — deferred to the `/add-admin` step per the workflow.
+1. **2025 brand reset:** current `nemopoolservices.com` identity (fish logo, orange/teal, 7+ years, Licensed & Insured) instead of the 2018 Port St. Lucie site.
+2. **Dual-branch architecture:** Bradenton (Manatee/Sarasota) and Fort Myers (Lee/Collier) shown as two distinct locations with their own phone, email, map and WhatsApp.
+3. **Region-aware quote form:** visitors choose their region first, then the request is pre-filled and routed to `wa.me/19413241491` or `wa.me/12399101818` automatically.
+4. **Mobile-first:** sticky tap-to-call/WhatsApp bar, stacked layout, large touch targets.
+5. **Trust first:** 7+ years, Licensed & Insured, family-owned and Satisfaction Guarantee surfaced in the hero and trust strip.
+6. **11-point checklist** reorganized into 4 visual categories (Chemistry, Cleaning, Filtration, Salt & Algae).
+7. **Local SEO:** LocalBusiness JSON-LD with both departments, addresses, phones, daily 6 AM–9 PM hours and all service cities; descriptive meta/OG tags; `robots.txt` + `sitemap.xml`.
+8. **No admin panel** created — deferred per the brief.

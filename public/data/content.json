@@ -1,69 +1,99 @@
 {
   "meta": {
     "lang": "en",
-    "title": "Nemo Pool Service | Family-Owned Pool Cleaning in Port St. Lucie, FL",
-    "description": "Family-owned pool cleaning and maintenance in Port St. Lucie, FL. Weekly full service, chemical balancing, salt cell care, filter cleaning and green pool recovery. Call (772) 579-1188.",
-    "keywords": "pool cleaning Port St. Lucie, pool service Port St. Lucie, pool maintenance, weekly pool service, green pool cleanup, salt cell cleaning, Nemo Pool Service",
-    "ogImage": "images/stock/pool-hero.jpg",
+    "title": "Nemo Pool Services | Pool Cleaning in Bradenton, Sarasota, Fort Myers & Naples, FL",
+    "description": "Family-owned, licensed and insured pool cleaning with 7+ years of experience. Weekly maintenance, chemical balancing, salt cell care and equipment checks across Bradenton, Sarasota, Fort Myers, Cape Coral, Bonita Springs, Estero and Naples, FL. Call (941) 324-1491 or (239) 910-1818.",
+    "keywords": "pool cleaning Bradenton, pool service Sarasota, pool cleaning Fort Myers, pool maintenance Cape Coral, pool service Naples, weekly pool service, salt cell cleaning, Nemo Pool Services",
+    "ogImage": "images/stock/hero-2025.jpg",
     "canonical": "https://nemo-pool-service.pages.dev/"
   },
   "brand": {
-    "name": "Nemo Pool Service",
+    "name": "Nemo Pool Services",
     "tagline": "Crystal-clear pools, the Golden Rule way.",
-    "logo": "images/client/nemo-logo.jpg",
-    "logoMark": "images/client/nemo-logo-mark.jpg",
-    "phoneDisplay": "(772) 579-1188",
-    "phoneHref": "tel:+17725791188",
-    "whatsapp": "https://wa.me/17725791188",
-    "address": "977 SW Aviation Ave, Port St. Lucie, FL 34953",
-    "addressShort": "977 SW Aviation Ave, Port St. Lucie",
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nemo+Pool+Service+977+SW+Aviation+Ave+Port+St+Lucie+FL+34953",
-    "mapEmbed": "https://maps.google.com/maps?q=977%20SW%20Aviation%20Ave%2C%20Port%20St.%20Lucie%2C%20FL%2034953&t=&z=14&ie=UTF8&iwloc=&output=embed"
+    "logo": "images/client/nemo-logo-mark.png",
+    "logoMark": "images/client/nemo-logo-mark.png",
+    "logoAlt": "Nemo Pool Services clownfish logo",
+    "phoneDisplay": "(941) 324-1491",
+    "phoneHref": "tel:+19413241491",
+    "whatsapp": "https://wa.me/19413241491",
+    "address": "5632 25th Street Circle East, Bradenton, FL 34203",
+    "addressShort": "5632 25th Street Circle East, Bradenton",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nemo+Pool+Services+5632+25th+Street+Circle+East+Bradenton+FL+34203",
+    "mapEmbed": "https://maps.google.com/maps?q=5632%2025th%20Street%20Circle%20East%2C%20Bradenton%2C%20FL%2034203&t=&z=13&ie=UTF8&iwloc=&output=embed",
+    "email": "sales@nemopoolservices.com",
+    "hoursShort": "Open daily · 6:00 AM – 9:00 PM",
+    "licensing": "Licensed & Insured",
+    "branches": [
+      {
+        "id": "manatee",
+        "name": "Manatee & Sarasota County",
+        "shortName": "Bradenton branch",
+        "address": "5632 25th Street Circle East, Bradenton, FL 34203",
+        "phoneDisplay": "(941) 324-1491",
+        "phoneHref": "tel:+19413241491",
+        "whatsapp": "https://wa.me/19413241491",
+        "email": "sales@nemopoolservices.com",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nemo+Pool+Services+5632+25th+Street+Circle+East+Bradenton+FL+34203",
+        "mapEmbed": "https://maps.google.com/maps?q=5632%2025th%20Street%20Circle%20East%2C%20Bradenton%2C%20FL%2034203&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      },
+      {
+        "id": "lee",
+        "name": "Lee & Collier County",
+        "shortName": "Fort Myers branch",
+        "address": "18291 Useppa Rd, Fort Myers, FL 33967",
+        "phoneDisplay": "(239) 910-1818",
+        "phoneHref": "tel:+12399101818",
+        "whatsapp": "https://wa.me/12399101818",
+        "email": "swfl@nemopoolservices.com",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nemo+Pool+Services+18291+Useppa+Rd+Fort+Myers+FL+33967",
+        "mapEmbed": "https://maps.google.com/maps?q=18291%20Useppa%20Rd%2C%20Fort%20Myers%2C%20FL%2033967&t=&z=12&ie=UTF8&iwloc=&output=embed"
+      }
+    ]
   },
   "nav": [
     { "label": "Services", "href": "#services" },
     { "label": "What's Included", "href": "#checklist" },
     { "label": "Why Nemo", "href": "#about" },
-    { "label": "Contact", "href": "#contact" }
+    { "label": "Locations", "href": "#contact" }
   ],
   "hero": {
-    "eyebrow": "Family-owned & operated in Port St. Lucie",
+    "eyebrow": "Family-owned · Licensed & Insured · 7+ years",
     "title": "A pool your family can jump into —",
     "titleAccent": "without lifting a finger.",
-    "subtitle": "Nemo Pool Service keeps Treasure Coast pools crystal clear and perfectly balanced. Weekly care, honest pricing and a genuine “Golden Rule” approach — every single visit.",
+    "subtitle": "Nemo Pool Services keeps pools crystal clear and perfectly balanced across Bradenton, Sarasota, Fort Myers and Naples. Weekly care, competitive pricing and a genuine “Golden Rule” approach — every single visit.",
     "primaryCta": { "label": "Request Service", "href": "#request" },
-    "secondaryCta": { "label": "Call (772) 579-1188", "href": "tel:+17725791188" },
-    "image": "images/stock/pool-hero.jpg",
-    "imageAlt": "A sparkling clean backyard swimming pool surrounded by palms",
+    "secondaryCta": { "label": "Call (941) 324-1491", "href": "tel:+19413241491" },
+    "image": "images/stock/hero-2025.jpg",
+    "imageAlt": "Pool technician vacuuming a clean, clear swimming pool",
     "badgeTitle": "Customer Satisfaction Guaranteed",
     "badgeText": "If something isn’t right, we make it right — promptly and thoroughly.",
     "stats": [
-      { "value": "5★", "label": "Neighborhood reputation" },
-      { "value": "7 days", "label": "Flexible scheduling" },
+      { "value": "7+ yrs", "label": "Pool care experience" },
+      { "value": "2", "label": "Local branch teams" },
       { "value": "11-point", "label": "Every-visit checklist" }
     ]
   },
   "trust": [
     { "icon": "family", "title": "Family-owned", "text": "A local, owner-operated team — not a franchise call center." },
-    { "icon": "shield", "title": "Satisfaction guaranteed", "text": "Any concern is handled with prompt, thorough attention." },
+    { "icon": "shield", "title": "Licensed & Insured", "text": "Fully licensed and insured for your complete peace of mind." },
     { "icon": "beaker", "title": "Balanced water", "text": "Chemistry tested and adjusted on every scheduled visit." },
-    { "icon": "pin", "title": "Local to PSL", "text": "Based on SW Aviation Ave, serving Port St. Lucie & nearby." }
+    { "icon": "pin", "title": "Two local branches", "text": "Bradenton for Manatee & Sarasota; Fort Myers for Lee & Collier." }
   ],
   "about": {
     "eyebrow": "Why Nemo",
     "title": "The Golden Rule, applied to every pool.",
     "paragraphs": [
-      "We are a family-owned and operated business that takes pride in offering exceptional service in every way. Our ethical, dependable approach brings you the most value for your pool service needs.",
-      "With so many pool companies to choose from, you can rest easy knowing Nemo Pool Service will be there to keep your pool crystal clear and chemically balanced for your family to enjoy year-round. Regular quality service also protects the longevity and efficiency of your equipment.",
-      "Every pool we service is a reflection on us. That is why we go above and beyond to earn your ongoing business — and why referrals mean the world to our family."
+      "We are a family-owned and operated business with more than 7 years of experience in the pool cleaning industry. Our team has the knowledge and skills to handle any pool cleaning job, no matter how big or small.",
+      "From our Bradenton and Fort Myers branches we keep pools crystal clear and chemically balanced for families across Manatee, Sarasota, Lee and Collier counties. Regular quality service also protects the longevity and efficiency of your equipment.",
+      "Every pool we service is a reflection on us. We stay in constant communication with our customers, offer competitive pricing, and go above and beyond to earn your ongoing business — and your referrals."
     ],
-    "image": "images/stock/pool-1.jpg",
-    "imageAlt": "Pool professional vacuuming a tiled swimming pool",
+    "image": "images/stock/service-2025.jpg",
+    "imageAlt": "Sparkling resort-style pool with clean decking and lounge chairs",
     "quote": "“Each pool we service is a reflection on us.”",
     "points": [
-      { "icon": "handshake", "title": "Ethical & dependable", "text": "Straight answers, fair pricing and service you can count on." },
+      { "icon": "handshake", "title": "Ethical & dependable", "text": "Straight answers, competitive pricing and service you can count on." },
       { "icon": "sparkle", "title": "Detail-obsessed", "text": "Waterline tiles, baskets, O-rings and timers — all checked." },
-      { "icon": "heart", "title": "Neighborly care", "text": "We treat your property and your family the way we’d want ours treated." }
+      { "icon": "heart", "title": "Neighborly care", "text": "Constant communication and a job we’re proud to leave behind." }
     ]
   },
   "services": {
@@ -157,15 +187,20 @@
     "title": "Clear water. Clean lines. Peace of mind.",
     "caption": "Photos illustrate the standard of care we deliver on every visit.",
     "items": [
-      { "image": "images/stock/pool-2.jpg", "alt": "Close-up of pool vacuum equipment on bright blue tile", "label": "Thorough vacuuming" },
-      { "image": "images/stock/pool-3.jpg", "alt": "Hand testing pool water chemistry with a test strip", "label": "Precise chemistry" },
-      { "image": "images/stock/pool-1.jpg", "alt": "Pool professional cleaning a tiled pool", "label": "Detail-focused care" }
+      { "image": "images/stock/pool-2025-a.jpg", "alt": "Pool vacuum hose and brush resting beside clear blue water", "label": "Thorough vacuuming" },
+      { "image": "images/stock/pool-2025-b.jpg", "alt": "Swimmer relaxing in a pristine infinity pool", "label": "Swim-ready clarity" },
+      { "image": "images/stock/service-2025.jpg", "alt": "Clean resort-style pool deck and sparkling water", "label": "Detail-focused care" }
     ]
   },
   "request": {
     "eyebrow": "Appointment request",
     "title": "Tell us about your pool.",
-    "intro": "Pick the service you need and share a few details. We’ll open a ready-to-send WhatsApp message so you can request your visit in one tap — no long forms, no waiting on hold.",
+    "intro": "Pick your region and the service you need. We’ll open a ready-to-send WhatsApp message to the right branch — no long forms, no waiting on hold.",
+    "regionLabel": "Which branch serves your pool?",
+    "regionOptions": [
+      { "id": "manatee", "label": "Manatee & Sarasota", "desc": "Bradenton · Sarasota · Palmetto", "whatsapp": "https://wa.me/19413241491", "phone": "(941) 324-1491", "email": "sales@nemopoolservices.com" },
+      { "id": "lee", "label": "Lee & Collier", "desc": "Fort Myers · Cape Coral · Naples", "whatsapp": "https://wa.me/12399101818", "phone": "(239) 910-1818", "email": "swfl@nemopoolservices.com" }
+    ],
     "serviceLabel": "What do you need?",
     "serviceOptions": [
       { "id": "Weekly Full-Service Maintenance", "label": "Weekly Maintenance", "desc": "Routine weekly care" },
@@ -177,41 +212,39 @@
       "name": "Your name",
       "namePlaceholder": "Jordan Smith",
       "phone": "Phone number (optional)",
-      "phonePlaceholder": "(772) 555-0123",
+      "phonePlaceholder": "(941) 555-0123",
       "location": "Neighborhood or pool address",
-      "locationPlaceholder": "e.g. St. Lucie West, or 1234 SW Example St",
+      "locationPlaceholder": "e.g. Lakewood Ranch, or 1234 25th St E",
       "notes": "Anything we should know?",
       "notesPlaceholder": "Pool size, salt or chlorine, green water, preferred day…"
     },
     "submit": "Send Request via WhatsApp",
-    "submitNote": "Opens WhatsApp with your details pre-filled. Nothing is sent until you press send.",
+    "submitNote": "Opens WhatsApp with your details pre-filled to your branch. Nothing is sent until you press send.",
     "successTitle": "Your message is ready.",
-    "successText": "WhatsApp should have opened in a new tab with your request. If it didn’t, use the button below — or call us directly.",
+    "successText": "WhatsApp should have opened in a new tab with your request routed to your branch. If it didn’t, use the button below — or call us directly.",
     "successButton": "Open WhatsApp again",
-    "callFallback": "Prefer to talk? Call",
-    "helper": "Prefer to text? WhatsApp is the fastest way to reach us."
+    "callFallback": "Prefer to talk? Call your branch",
+    "helper": "Choose your region — we’ll route you to the right local team."
   },
   "contact": {
-    "eyebrow": "Get in touch",
-    "title": "Serving Port St. Lucie & the Treasure Coast.",
-    "intro": "Have a question about your pool or want to schedule a visit? Call, message or stop by — we’re happy to help.",
+    "eyebrow": "Locations",
+    "title": "Two local branches. One standard of care.",
+    "intro": "Serving Manatee, Sarasota, Lee and Collier counties from Bradenton and Fort Myers. Call, message or stop by — we’re happy to help.",
     "phoneLabel": "Call or text",
     "addressLabel": "Visit us",
     "hoursLabel": "Hours",
     "hours": [
-      { "day": "Monday – Friday", "time": "9:00 AM – 6:00 PM" },
-      { "day": "Saturday", "time": "By appointment" },
-      { "day": "Sunday", "time": "Closed" }
+      { "day": "Monday – Sunday", "time": "6:00 AM – 9:00 PM" }
     ],
-    "hoursNote": "Need a different time? We also offer flexible 7-day scheduling by appointment — just ask.",
-    "ctaCall": "Call (772) 579-1188",
+    "hoursNote": "Open daily, 6:00 AM – 9:00 PM. Flexible scheduling to fit your needs.",
+    "ctaCall": "Call your branch",
     "ctaWhatsapp": "Message on WhatsApp",
     "ctaDirections": "Get directions",
-    "serviceArea": "Also serving nearby St. Lucie County neighborhoods, including St. Lucie West, Tradition, Lakewood Park and Fort Pierce."
+    "serviceArea": "Service areas: Bradenton, Sarasota, Palmetto, Fort Myers, San Carlos Park, Bonita Springs, Cape Coral, Estero, Lehigh Acres and Naples, FL."
   },
   "footer": {
-    "blurb": "Family-owned pool cleaning and maintenance in Port St. Lucie, Florida. Dependable service, balanced water and a genuine Golden Rule approach.",
-    "copyright": "© 2026 Nemo Pool Service. All rights reserved.",
-    "credit": "Serving Port St. Lucie, FL since 2018."
+    "blurb": "Family-owned pool cleaning and maintenance across Southwest Florida. 7+ years of experience, licensed and insured, with a genuine Golden Rule approach.",
+    "copyright": "© 2026 Nemo Pool Services. All rights reserved.",
+    "credit": "Serving Manatee, Sarasota, Lee & Collier counties since 2018."
   }
 }

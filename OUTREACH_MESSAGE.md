@@ -1,40 +1,40 @@
-# Outreach Message — Nemo Pool Service
+# Outreach Message — Nemo Pool Services
 
-No public email address was found on `nemopoolservice.com` (no `mailto:` links, no email in the HTML, metadata or footer). The Gmail draft webhook was therefore **not** called. Use the copy below in their website contact form or send it manually once an address is confirmed.
-
-**Live preview:** https://nemo-pool-service.pages.dev/
+**To:** sales@nemopoolservices.com
+**Preview:** https://nemo-pool-service.pages.dev/
+**Status:** Sent to the Gmail draft webhook as a draft (never auto-sent).
 
 ---
 
-## Subject (if sending by email)
+## Subject
 
-A modern website preview for Nemo Pool Service
+A unified, faster website preview for both Nemo Pool Services branches
 
 ---
 
 ## Message
 
-Hi Nemo Pool Service team,
+Hi Nemo Pool Services team,
 
-I came across your website and wanted to reach out with something I think you'll appreciate.
+I came across your current site (nemopoolservices.com) and your older Port St. Lucie site (nemopoolservice.com), and noticed the story they tell together: a family-owned company with 7+ years of experience, Licensed & Insured, now running two Southwest Florida branches — Bradenton for Manatee & Sarasota County, and Fort Myers for Lee & Collier County.
 
-You've built a genuinely great local reputation — family-owned, "Golden Rule" service, and a Customer Satisfaction Guarantee. But your current site was built back in 2018 on GoDaddy, and on a phone it's mostly a long column of text. The trust is there; the first impression doesn't quite match it.
+You've built a genuinely strong local reputation. But the two sites split that story, and on a phone the current layout is mostly a long column of text. The trust is there; the first impression doesn't quite match it.
 
-So I built a free, modern preview of what Nemo Pool Service could look like:
+So I built a free, modern preview that unifies both branches:
 
 **https://nemo-pool-service.pages.dev/**
 
 A few things I focused on:
 
-- A clean, mobile-first design using your real logo and brand colors.
-- Your family-owned story, Golden Rule values and Satisfaction Guarantee front and center.
-- Your full 11-point service checklist broken into easy-to-scan cards (chemistry, cleaning, filtration, salt/algae).
-- A one-tap service request form that opens a pre-filled WhatsApp message to (772) 579-1188 — plus tap-to-call and your address/hours.
-- Local SEO basics so Port St. Lucie homeowners can find you.
+- A clean, mobile-first design using your real clownfish logo and brand colors.
+- Both branches front and center — Bradenton (5632 25th Street Circle East, (941) 324-1491, sales@nemopoolservices.com) and Fort Myers (18291 Useppa Rd, (239) 910-1818, swfl@nemopoolservices.com).
+- Your 7+ years of experience, Licensed & Insured status and daily 6:00 AM – 9:00 PM hours surfaced early.
+- A quote form where visitors choose their region, then get an instant pre-filled WhatsApp message routed to the correct branch — `wa.me/19413241491` for Manatee/Sarasota or `wa.me/12399101818` for Lee/Collier.
+- Your full service checklist (chemistry, cleaning, filtration, salt & algae) organized into easy-to-scan cards, plus dedicated maps for both locations and local SEO for every service city.
 
-There's no cost and no obligation to this preview — it's simply a demonstration. If you like the direction, I can also set up a simple admin panel so your team can update text and photos anytime without touching code.
+There's no cost and no obligation to this preview — it's simply a demonstration. If you like the direction, I can also set up a simple admin panel so your team can update text and photos anytime without touching code, or point it at your own domain.
 
-If you'd rather keep your current site, no problem at all — I'd just be glad to hear your thoughts.
+If you'd rather keep your current sites, no problem at all — I'd just be glad to hear your thoughts.
 
 You can reply here, call/text me, or message me on WhatsApp.
 
@@ -42,9 +42,3 @@ Best regards,
 [Your name]
 [Your phone]
 [Your email]
-
----
-
-## Short version (website contact form)
-
-Hi Nemo Pool Service — I really like your family-owned, Golden Rule approach. I noticed your site is still the 2018 GoDaddy layout, so I built a free modern preview of what it could look like: https://nemo-pool-service.pages.dev/ — it keeps your real logo and colors, organizes your 11-point checklist into scannable cards, and adds a one-tap WhatsApp service request form. No cost or obligation; happy to hear your thoughts. Thanks!
