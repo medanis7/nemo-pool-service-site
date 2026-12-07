@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Nemo Pool Service | Family-Owned Pool Cleaning in Port St. Lucie, FL",
+    "description": "Family-owned pool cleaning and maintenance in Port St. Lucie, FL. Weekly full service, chemical balancing, salt cell care, filter cleaning and green pool recovery. Call (772) 579-1188.",
+    "keywords": "pool cleaning Port St. Lucie, pool service Port St. Lucie, pool maintenance, weekly pool service, green pool cleanup, salt cell cleaning, Nemo Pool Service",
+    "ogImage": "images/stock/pool-hero.jpg",
+    "canonical": "https://nemo-pool-service.pages.dev/"
+  },
+  "brand": {
+    "name": "Nemo Pool Service",
+    "tagline": "Crystal-clear pools, the Golden Rule way.",
+    "logo": "images/client/nemo-logo.jpg",
+    "logoMark": "images/client/nemo-logo-mark.jpg",
+    "phoneDisplay": "(772) 579-1188",
+    "phoneHref": "tel:+17725791188",
+    "whatsapp": "https://wa.me/17725791188",
+    "address": "977 SW Aviation Ave, Port St. Lucie, FL 34953",
+    "addressShort": "977 SW Aviation Ave, Port St. Lucie",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nemo+Pool+Service+977+SW+Aviation+Ave+Port+St+Lucie+FL+34953",
+    "mapEmbed": "https://maps.google.com/maps?q=977%20SW%20Aviation%20Ave%2C%20Port%20St.%20Lucie%2C%20FL%2034953&t=&z=14&ie=UTF8&iwloc=&output=embed"
+  },
+  "nav": [
+    { "label": "Services", "href": "#services" },
+    { "label": "What's Included", "href": "#checklist" },
+    { "label": "Why Nemo", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Family-owned & operated in Port St. Lucie",
+    "title": "A pool your family can jump into —",
+    "titleAccent": "without lifting a finger.",
+    "subtitle": "Nemo Pool Service keeps Treasure Coast pools crystal clear and perfectly balanced. Weekly care, honest pricing and a genuine “Golden Rule” approach — every single visit.",
+    "primaryCta": { "label": "Request Service", "href": "#request" },
+    "secondaryCta": { "label": "Call (772) 579-1188", "href": "tel:+17725791188" },
+    "image": "images/stock/pool-hero.jpg",
+    "imageAlt": "A sparkling clean backyard swimming pool surrounded by palms",
+    "badgeTitle": "Customer Satisfaction Guaranteed",
+    "badgeText": "If something isn’t right, we make it right — promptly and thoroughly.",
+    "stats": [
+      { "value": "5★", "label": "Neighborhood reputation" },
+      { "value": "7 days", "label": "Flexible scheduling" },
+      { "value": "11-point", "label": "Every-visit checklist" }
+    ]
+  },
+  "trust": [
+    { "icon": "family", "title": "Family-owned", "text": "A local, owner-operated team — not a franchise call center." },
+    { "icon": "shield", "title": "Satisfaction guaranteed", "text": "Any concern is handled with prompt, thorough attention." },
+    { "icon": "beaker", "title": "Balanced water", "text": "Chemistry tested and adjusted on every scheduled visit." },
+    { "icon": "pin", "title": "Local to PSL", "text": "Based on SW Aviation Ave, serving Port St. Lucie & nearby." }
+  ],
+  "about": {
+    "eyebrow": "Why Nemo",
+    "title": "The Golden Rule, applied to every pool.",
+    "paragraphs": [
+      "We are a family-owned and operated business that takes pride in offering exceptional service in every way. Our ethical, dependable approach brings you the most value for your pool service needs.",
+      "With so many pool companies to choose from, you can rest easy knowing Nemo Pool Service will be there to keep your pool crystal clear and chemically balanced for your family to enjoy year-round. Regular quality service also protects the longevity and efficiency of your equipment.",
+      "Every pool we service is a reflection on us. That is why we go above and beyond to earn your ongoing business — and why referrals mean the world to our family."
+    ],
+    "image": "images/stock/pool-1.jpg",
+    "imageAlt": "Pool professional vacuuming a tiled swimming pool",
+    "quote": "“Each pool we service is a reflection on us.”",
+    "points": [
+      { "icon": "handshake", "title": "Ethical & dependable", "text": "Straight answers, fair pricing and service you can count on." },
+      { "icon": "sparkle", "title": "Detail-obsessed", "text": "Waterline tiles, baskets, O-rings and timers — all checked." },
+      { "icon": "heart", "title": "Neighborly care", "text": "We treat your property and your family the way we’d want ours treated." }
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Care for every kind of pool.",
+    "intro": "From routine weekly maintenance to a full green-to-clean recovery, choose the service that fits your pool — and we’ll take it from there.",
+    "cards": [
+      {
+        "id": "weekly",
+        "icon": "calendar",
+        "title": "Weekly Full-Service Maintenance",
+        "text": "Our signature visit: complete chemical balancing, netting, brushing, basket cleaning, waterline tiles and equipment checks — all in one thorough stop.",
+        "bullets": ["Chemical analysis & balancing", "Net, brush & vacuum", "Baskets, filter & equipment check"],
+        "cta": "Request weekly service"
+      },
+      {
+        "id": "chemical",
+        "icon": "beaker",
+        "title": "Chemical & Salt Cell Care",
+        "text": "Precise testing and adjustment of pH, alkalinity, calcium hardness, stabilizer, salt and chlorine — plus salt cell acid washing when needed.",
+        "bullets": ["pH, alkalinity & hardness", "Salt & chlorine levels", "Salt cell acid wash"],
+        "cta": "Request chemical care"
+      },
+      {
+        "id": "green",
+        "icon": "leaf",
+        "title": "Green Pool & Algaecide Treatment",
+        "text": "A stubborn green pool doesn’t stand a chance. We treat algae, balance the water and bring your pool back to swim-ready clarity.",
+        "bullets": ["Algaecide treatment", "Shock & rebalance", "Follow-up clarity check"],
+        "cta": "Request green pool help"
+      },
+      {
+        "id": "equipment",
+        "icon": "wrench",
+        "title": "Equipment Check & Tune-Up",
+        "text": "Filters, pumps, O-rings and timers inspected and adjusted so your system runs quietly, efficiently and reliably.",
+        "bullets": ["Filter & pump inspection", "O-ring lubrication", "Pump timer adjustment"],
+        "cta": "Request equipment check"
+      }
+    ]
+  },
+  "checklist": {
+    "eyebrow": "What’s included",
+    "title": "Our 11-point pool care checklist.",
+    "intro": "No guesswork, no shortcuts. Every scheduled visit is built around the same thorough routine that keeps your water safe and your equipment healthy.",
+    "cards": [
+      {
+        "icon": "beaker",
+        "title": "Water Chemistry",
+        "items": [
+          "Complete chemical analysis",
+          "Add chemicals as needed to maintain correct pH",
+          "Balance alkalinity, calcium hardness & stabilizer",
+          "Maintain proper salt & chlorine levels"
+        ]
+      },
+      {
+        "icon": "net",
+        "title": "Cleaning & Surface Care",
+        "items": [
+          "Net the pool surface",
+          "Brush pool interior walls & steps",
+          "Vacuum as needed",
+          "Clean waterline tiles"
+        ]
+      },
+      {
+        "icon": "filter",
+        "title": "Filtration & Equipment",
+        "items": [
+          "Clean filter",
+          "Empty pump basket & skimmer basket",
+          "Check equipment operation",
+          "Lubricate O-rings as needed",
+          "Adjust pump timers as needed"
+        ]
+      },
+      {
+        "icon": "salt",
+        "title": "Salt & Algae Care",
+        "items": [
+          "Acid wash salt cells as needed",
+          "Apply algaecides as needed"
+        ]
+      }
+    ],
+    "note": "Every pool is different. Your technician will note anything unusual and recommend the right next step — never an unnecessary upsell."
+  },
+  "gallery": {
+    "eyebrow": "The Nemo standard",
+    "title": "Clear water. Clean lines. Peace of mind.",
+    "caption": "Photos illustrate the standard of care we deliver on every visit.",
+    "items": [
+      { "image": "images/stock/pool-2.jpg", "alt": "Close-up of pool vacuum equipment on bright blue tile", "label": "Thorough vacuuming" },
+      { "image": "images/stock/pool-3.jpg", "alt": "Hand testing pool water chemistry with a test strip", "label": "Precise chemistry" },
+      { "image": "images/stock/pool-1.jpg", "alt": "Pool professional cleaning a tiled pool", "label": "Detail-focused care" }
+    ]
+  },
+  "request": {
+    "eyebrow": "Appointment request",
+    "title": "Tell us about your pool.",
+    "intro": "Pick the service you need and share a few details. We’ll open a ready-to-send WhatsApp message so you can request your visit in one tap — no long forms, no waiting on hold.",
+    "serviceLabel": "What do you need?",
+    "serviceOptions": [
+      { "id": "Weekly Full-Service Maintenance", "label": "Weekly Maintenance", "desc": "Routine weekly care" },
+      { "id": "Chemical & Salt Cell Care", "label": "Chemical & Salt Cell", "desc": "Balance & salt cell care" },
+      { "id": "Green Pool / Algaecide Treatment", "label": "Green Pool Recovery", "desc": "Algae & clarity fix" },
+      { "id": "Equipment Check & Tune-Up", "label": "Equipment Check", "desc": "Pump, filter & timers" }
+    ],
+    "fields": {
+      "name": "Your name",
+      "namePlaceholder": "Jordan Smith",
+      "phone": "Phone number (optional)",
+      "phonePlaceholder": "(772) 555-0123",
+      "location": "Neighborhood or pool address",
+      "locationPlaceholder": "e.g. St. Lucie West, or 1234 SW Example St",
+      "notes": "Anything we should know?",
+      "notesPlaceholder": "Pool size, salt or chlorine, green water, preferred day…"
+    },
+    "submit": "Send Request via WhatsApp",
+    "submitNote": "Opens WhatsApp with your details pre-filled. Nothing is sent until you press send.",
+    "successTitle": "Your message is ready.",
+    "successText": "WhatsApp should have opened in a new tab with your request. If it didn’t, use the button below — or call us directly.",
+    "successButton": "Open WhatsApp again",
+    "callFallback": "Prefer to talk? Call",
+    "helper": "Prefer to text? WhatsApp is the fastest way to reach us."
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "title": "Serving Port St. Lucie & the Treasure Coast.",
+    "intro": "Have a question about your pool or want to schedule a visit? Call, message or stop by — we’re happy to help.",
+    "phoneLabel": "Call or text",
+    "addressLabel": "Visit us",
+    "hoursLabel": "Hours",
+    "hours": [
+      { "day": "Monday – Friday", "time": "9:00 AM – 6:00 PM" },
+      { "day": "Saturday", "time": "By appointment" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "hoursNote": "Need a different time? We also offer flexible 7-day scheduling by appointment — just ask.",
+    "ctaCall": "Call (772) 579-1188",
+    "ctaWhatsapp": "Message on WhatsApp",
+    "ctaDirections": "Get directions",
+    "serviceArea": "Also serving nearby St. Lucie County neighborhoods, including St. Lucie West, Tradition, Lakewood Park and Fort Pierce."
+  },
+  "footer": {
+    "blurb": "Family-owned pool cleaning and maintenance in Port St. Lucie, Florida. Dependable service, balanced water and a genuine Golden Rule approach.",
+    "copyright": "© 2026 Nemo Pool Service. All rights reserved.",
+    "credit": "Serving Port St. Lucie, FL since 2018."
+  }
+}

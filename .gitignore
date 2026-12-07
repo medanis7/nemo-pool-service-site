@@ -1,0 +1,15 @@
+# Dependencies / build artifacts
+node_modules/
+.wrangler/
+.vercel/
+
+# Local secrets & automation
+.env
+.env.*
+telegram-bridge.ps1
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
